@@ -1,0 +1,20 @@
+.skills{
+  width:76%;
+  margin:auto;
+  background:white;
+  padding:30px;
+  border-radius:18px;
+}
+
+.skill-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:15px;
+}
+
+.skill-item{
+  padding:15px;
+  background:#f8fafc;
+  border:1px solid #e5e7eb;
+  border-radius:10px;
+}

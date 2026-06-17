@@ -1,0 +1,227 @@
+/* =========================================
+   CERTIFICATES SECTION
+========================================= */
+
+.certificates-section {
+  padding: 120px 12%;
+  position: relative;
+  overflow: hidden;
+  color: white;
+
+  background:
+    radial-gradient(circle at 25% 25%, rgba(37, 99, 235, 0.22), transparent 25%),
+    radial-gradient(circle at 85% 75%, rgba(59, 130, 246, 0.25), transparent 28%),
+    linear-gradient(135deg, #030712, #06152e, #0b2a66);
+}
+
+.certificates-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(59, 130, 246, 0.3) 1px, transparent 1px);
+  background-size: 28px 28px;
+  opacity: 0.13;
+}
+
+.certificates-section::after {
+  content: "";
+  position: absolute;
+  width: 650px;
+  height: 650px;
+  left: -280px;
+  bottom: -320px;
+  border-radius: 50%;
+  border: 1px solid rgba(96, 165, 250, 0.3);
+  box-shadow: 0 0 80px rgba(37, 99, 235, 0.25);
+}
+
+/* =========================================
+   CERTIFICATES HEADER
+========================================= */
+
+.certificates-header {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.certificates-header span {
+  color: #60a5fa;
+  letter-spacing: 3px;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.certificates-header h2 {
+  font-size: 48px;
+  margin: 12px 0;
+}
+
+.certificates-header p {
+  color: #cbd5e1;
+  font-size: 18px;
+}
+
+/* =========================================
+   CERTIFICATES WRAPPER
+========================================= */
+
+.certificates-wrapper {
+  position: relative;
+  z-index: 2;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+/* =========================================
+   CERTIFICATE CARD
+========================================= */
+
+.certificate-card {
+  background: rgba(15, 23, 42, 0.65);
+  border: 1px solid rgba(96, 165, 250, 0.25);
+  border-radius: 26px;
+  overflow: hidden;
+  backdrop-filter: blur(16px);
+  transition: 0.35s;
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.25);
+}
+
+.certificate-card:hover {
+  transform: translateY(-12px);
+  border-color: rgba(96, 165, 250, 0.7);
+  box-shadow:
+    0 25px 70px rgba(37, 99, 235, 0.25),
+    0 0 40px rgba(37, 99, 235, 0.2);
+}
+
+/* =========================================
+   CERTIFICATE IMAGE
+========================================= */
+
+.certificate-image {
+  height: 230px;
+  position: relative;
+  overflow: hidden;
+  padding: 16px;
+}
+
+.certificate-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background: #0f172a;
+  border-radius: 18px;
+  transition: 0.4s;
+}
+
+.certificate-card:hover .certificate-image img {
+  transform: scale(1.06);
+}
+
+.certificate-image::after {
+  content: "";
+  position: absolute;
+  inset: 16px;
+  border-radius: 18px;
+  background: linear-gradient(
+    to top,
+    rgba(15, 23, 42, 0.45),
+    transparent
+  );
+  pointer-events: none;
+}
+
+/* =========================================
+   CERTIFICATE ICON
+========================================= */
+
+.certificate-icon {
+  position: absolute;
+  right: 28px;
+  bottom: -24px;
+
+  width: 70px;
+  height: 70px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: linear-gradient(135deg, #2563eb, #60a5fa);
+  color: white;
+
+  border-radius: 18px;
+  font-size: 28px;
+
+  z-index: 3;
+  box-shadow: 0 18px 40px rgba(37, 99, 235, 0.5);
+}
+
+/* =========================================
+   CERTIFICATE CONTENT
+========================================= */
+
+.certificate-content {
+  padding: 42px 26px 28px;
+}
+
+.certificate-category {
+  display: inline-block;
+  background: rgba(37, 99, 235, 0.18);
+  color: #60a5fa;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+
+.certificate-content h3 {
+  font-size: 25px;
+  margin-bottom: 14px;
+}
+
+.certificate-content p {
+  color: #cbd5e1;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+/* =========================================
+   CERTIFICATE FOOTER
+========================================= */
+
+.certificate-footer {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(148, 163, 184, 0.22);
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.certificate-footer span {
+  color: #60a5fa;
+  font-weight: 700;
+}
+
+.certificate-footer a {
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.certificate-footer a i {
+  margin-left: 6px;
+  color: #60a5fa;
+}
+
+.certificate-footer a:hover {
+  color: #60a5fa;
+}

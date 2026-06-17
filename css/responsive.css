@@ -1,0 +1,99 @@
+@media(max-width:900px){
+  .hero {
+    padding: 110px 5% 50px;
+  }
+
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-buttons,
+  .socials {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  .hero h3 {
+    font-size: 18px;
+  }
+
+  .hero-image-wrapper {
+    width: 330px;
+    height: 330px;
+  }
+
+  .profile-ring {
+    width: 260px;
+    height: 260px;
+  }
+
+  .orbit-one {
+    width: 300px;
+    height: 300px;
+  }
+
+  .orbit-two {
+    width: 330px;
+    height: 190px;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-card {
+    border-right: none;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.25);
+  }
+}
+
+@media(max-width:900px) {
+  .about-section {
+    padding: 90px 5%;
+  }
+
+  .about-header h2 {
+    font-size: 36px;
+  }
+
+  .about-wrapper {
+    grid-template-columns: 1fr;
+    padding: 28px;
+  }
+
+  .about-photo img {
+    height: 360px;
+  }
+
+  .about-cards,
+  .about-info {
+    grid-template-columns: 1fr;
+  }
+
+  .about-right h3 {
+    font-size: 28px;
+  }
+}
+
+@media(max-width:900px) {
+  .certificates-section {
+    padding: 90px 5%;
+  }
+
+  .certificates-header h2 {
+    font-size: 36px;
+  }
+
+  .certificates-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .certificate-image {
+    height: 220px;
+  }
+}
